@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cucinare-Assistent — Datenschutzerklärung</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 24px; color: #1a1814; line-height: 1.6; background: #faf6ea; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: 36px; color: #4a6b3a; margin-bottom: 6px; }
+  h2 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: 22px; color: #35502a; margin-top: 32px; }
+  .meta { color: #666; font-size: 13px; margin-bottom: 24px; }
+  a { color: #c8202a; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  hr { border: none; border-top: 1px solid #d6cdb1; margin: 32px 0; }
+  .lang { display: flex; gap: 12px; font-size: 13px; }
+  .lang a { text-decoration: none; }
+</style>
+</head>
+<body>
+
+<nav class="lang">
+  <a href="#de">Deutsch</a> · <a href="#en">English</a>
+</nav>
+
+<section id="de">
+<h1>Datenschutzerklärung</h1>
+<p class="meta">Cucinare-Assistent · App-Version 1.0 · Stand: April 2026</p>
+
+<p>Diese Datenschutzerklärung beschreibt, wie die App <strong>Cucinare-Assistent</strong> mit Daten umgeht, die bei der Nutzung anfallen. Die App wird intern von der Restaurantgruppe <strong>Cucina Ristorante</strong> (cucinarestaurant.ch) für die Tagesmenü-Planung in den fünf Filialen in Zürich genutzt.</p>
+
+<h2>1. Verantwortliche Stelle</h2>
+<p>Cucina Ristorante<br>
+Filialen: Zürich (mehrere Standorte)<br>
+Website: <a href="https://cucinarestaurant.ch">cucinarestaurant.ch</a><br>
+Kontakt: über die Webseite</p>
+
+<h2>2. Welche Daten werden verarbeitet?</h2>
+<p>Die App ist ein Werkzeug zur Generierung von Tagesmenüvorschlägen. Beim Klick auf "Generieren" sendet die App folgende Informationen an unseren Server:</p>
+<ul>
+  <li>Die vom Koch ausgewählten Zutaten (z. B. "Tomaten", "Auberginen", "Lachs")</li>
+  <li>Optional eingegebene Spezialzutaten als Freitext</li>
+  <li>Die Filiale (z. B. "zentrum", "altstetten") sowie das Datum</li>
+  <li>Einen statischen API-Schlüssel zur Authentifizierung der App gegen den Server</li>
+</ul>
+<p>Es werden <strong>keine</strong> personenbezogenen Daten erhoben. Die App verlangt weder Login, noch Name, E-Mail-Adresse, Telefonnummer, Standort, Kontakte, Fotos oder Gesundheitsdaten. Es werden keine Werbe- oder Tracking-Identifikatoren (IDFA, AAID) gelesen oder weitergegeben.</p>
+
+<h2>3. Zweck der Verarbeitung</h2>
+<p>Die übertragenen Zutaten und das Datum dienen ausschliesslich dazu, mithilfe eines KI-Modells (OpenAI) drei italienische Rezeptvorschläge pro Kategorie zu erzeugen. Die Antwort wird in der App angezeigt und auf unserem Server in einem filialspezifischen Archiv gespeichert, damit das Küchenteam zu früheren Tagesmenüs zurückblättern kann.</p>
+
+<h2>4. Drittanbieter</h2>
+<p>Zur Generierung der Rezepte rufen wir die <strong>OpenAI API</strong> auf (chat/completions). An OpenAI werden ausschliesslich die ausgewählten Zutaten als Prompt-Kontext übermittelt — keine Geräte- oder Nutzerinformationen. Es ist keine Verbindung zu Werbenetzwerken, Analytics-SDKs (z. B. Google Analytics, Firebase Analytics, Mixpanel) oder Social-Media-Plattformen aktiv.</p>
+
+<h2>5. Speicherung und Löschung</h2>
+<p>Die generierten Menüvorschläge werden auf unserem Server in der Schweiz/EU als JSON-Datei abgelegt. Da keine Personen identifiziert werden, gibt es keinen Bezug zu einem Nutzer. Einträge können jederzeit von der Restaurantleitung entfernt werden.</p>
+
+<h2>6. Sicherheit</h2>
+<p>Die Kommunikation zwischen App und Server erfolgt ausschliesslich über HTTPS (TLS). Der Server ist durch einen API-Schlüssel und Rate-Limiting (20 Anfragen pro Minute pro IP) geschützt.</p>
+
+<h2>7. Rechte der Nutzerinnen und Nutzer</h2>
+<p>Da die App keine personenbezogenen Daten erhebt, fallen Auskunfts-, Berichtigungs- oder Löschungsrechte nach DSGVO/DSG faktisch nicht an. Bei Fragen zur Verarbeitung wenden Sie sich bitte an die Restaurantleitung über die Website cucinarestaurant.ch.</p>
+
+<h2>8. Änderungen</h2>
+<p>Diese Erklärung kann bei wesentlichen Änderungen der App angepasst werden. Die jeweils aktuelle Fassung ist über diese URL verfügbar.</p>
+</section>
+
+<hr>
+
+<section id="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Cucinare-Assistent · App version 1.0 · Last updated: April 2026</p>
+
+<p>This privacy policy describes how the <strong>Cucinare-Assistent</strong> app handles data. The app is used internally by the <strong>Cucina Ristorante</strong> restaurant group (cucinarestaurant.ch) for daily menu planning across the five Zürich locations.</p>
+
+<h2>1. Data Controller</h2>
+<p>Cucina Ristorante · Zürich · <a href="https://cucinarestaurant.ch">cucinarestaurant.ch</a></p>
+
+<h2>2. What data is processed</h2>
+<p>When the chef taps "Generate", the app sends to our backend:</p>
+<ul>
+  <li>The selected ingredients (e.g. "tomatoes", "eggplant", "salmon")</li>
+  <li>Optional free-text "special ingredients"</li>
+  <li>Branch identifier (e.g. "zentrum") and the date</li>
+  <li>A static API key used to authenticate the app to the server</li>
+</ul>
+<p>The app does <strong>not</strong> collect personal data. There is no login, and we do not request name, e-mail, phone number, location, contacts, photos, or health data. No advertising or tracking identifiers (IDFA, AAID) are read or shared.</p>
+
+<h2>3. Purpose</h2>
+<p>The submitted ingredients are used solely to generate three Italian recipe suggestions per category via an AI model (OpenAI). The response is shown in the app and saved in a branch-specific archive on our server so the kitchen team can review past daily menus.</p>
+
+<h2>4. Third parties</h2>
+<p>We call the <strong>OpenAI API</strong> (chat/completions) to generate recipes. Only the selected ingredients are sent to OpenAI as prompt context — no device or user information. The app does not integrate analytics SDKs, advertising networks, or social media platforms.</p>
+
+<h2>5. Storage</h2>
+<p>Generated suggestions are stored on our server (Switzerland/EU) as JSON files. Because no individuals are identified, the data cannot be linked to a person.</p>
+
+<h2>6. Security</h2>
+<p>All app-server communication is over HTTPS (TLS). The backend is protected by a static API key and rate limiting (20 requests per minute per IP).</p>
+
+<h2>7. Rights</h2>
+<p>As no personal data is collected, GDPR/FADP rights to access, correction, or deletion do not practically apply. For any questions, please contact the restaurant via cucinarestaurant.ch.</p>
+
+<h2>8. Changes</h2>
+<p>We may update this policy when the app changes substantially. The latest version will always be available at this URL.</p>
+</section>
+
+</body>
+</html>
